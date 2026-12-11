@@ -1,0 +1,15 @@
+# Secrets — never commit the real key.
+.env
+
+# Dependencies (none today, but keep this if any are added later).
+node_modules/
+
+# OS / editor noise.
+.DS_Store
+
+# Demo intermediates (the final mp4 is demo/preswap-check-demo.mp4)
+demo/raw/
+demo/narration.wav
+
+# Internal submission draft — never publish
+SUBMISSION_DRAFT.md

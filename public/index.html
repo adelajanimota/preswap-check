@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pre-swap Check — Is this Solana token safe to buy?</title>
+  <meta name="description" content="Paste a Solana token address and get a plain-language safety check before you swap: liquidity, pool age, mint and freeze authority, holder concentration and recent selling.">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>Pre-swap Check</h1>
+      <p class="tagline">Paste a Solana token address. We check it before you buy it — in plain language, no jargon.</p>
+    </header>
+
+    <div id="mockBanner" class="banner" hidden>
+      Demo data — no live key is connected yet, so this is a sample check, not a live one.
+    </div>
+
+    <form id="checkForm" autocomplete="off">
+      <label for="address">Solana token address</label>
+      <div class="row">
+        <input id="address" name="address" type="text" inputmode="text"
+          placeholder="e.g. So11111111111111111111111111111111111111112"
+          spellcheck="false" required>
+        <button type="submit" id="checkBtn">Check</button>
+      </div>
+      <button type="button" id="demoBtn" class="linklike">Try a demo check</button>
+      <p id="formError" class="error" hidden></p>
+    </form>
+
+    <section id="results" hidden aria-live="polite">
+      <div id="verdictBadge" class="verdict">—</div>
+      <p id="verdictSummary" class="summary"></p>
+      <h2 id="tokenTitle"></h2>
+
+      <ul id="reasons" class="reasons"></ul>
+
+      <h3>The facts</h3>
+      <dl id="facts" class="facts"></dl>
+
+      <h3>Top holders</h3>
+      <ol id="holders" class="holders"></ol>
+
+      <p id="failedNote" class="note" hidden></p>
+    </section>
+
+    <footer>
+      <p>Market data by <a href="https://www.coingecko.com/" target="_blank" rel="noopener">CoinGecko</a>.
+      This check is research, not financial advice. A clean check does not make a token a good buy — most new tokens go to zero.</p>
+    </footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
